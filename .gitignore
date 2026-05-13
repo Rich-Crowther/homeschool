@@ -1,0 +1,41 @@
+# Images (large media — stored locally, not committed)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.MP.jpg
+*.gif
+*.webp
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node / App development
+node_modules/
+.env
+.env.local
+.env.*
+*.log
+dist/
+build/
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Sensitive data
+*password*
+*credentials*
+
+# Keep these explicitly
+!*.pdf
+!*.md
+!*.json
+!*.txt
+!*.html
+!*.csv
