@@ -248,6 +248,6 @@
 - **Morning block (9–12):** ELA/Reading + Math (independent)
 - **Afternoon block (1–2:30):** Science, SS, Projects, Homestead, Culture, AI
 - **PE:** Tampa Elks Aquatics swim team — Mon/Tue/Thu/Fri/Sat at 4:20pm — $49.95/mo
-- **Pottery:** Weekly (confirmed on calendar — Juliette's pottery wheel class)
+- **Pottery:** Weekly (confirmed on calendar — Becky's pottery wheel class)
 - **Animals:** Dog, cats, chickens (2), rabbit, ferrets
 - **Small business ideas for Becky:** Apothecary, teas, face painting, bee farm, candle art

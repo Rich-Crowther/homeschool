@@ -177,7 +177,7 @@
 | Activity | Details | Schedule | Cost |
 |---|---|---|---|
 | **Swim Team** | Tampa Elks Aquatics — competitive | Mon/Tue/Thu/Fri/Sat @ 4:20–4:50pm | $49.95/mo |
-| **Pottery** | Wheel class (Juliette) | Mondays @ 4:30pm | TBD |
+| **Pottery** | Wheel class (Becky) | Mondays @ 4:30pm | TBD |
 | **Rock Climbing** | Local gym | TBD | TBD |
 | **Yoga** | At home | 3x/week (morning rotation) | Free |
 | **Dog Walk** | Morning routine | 3x/week | Free |
